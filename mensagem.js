@@ -1,3 +1,8 @@
+/*
+Pessoa 1 – Desenvolvimento do arquivo mensagem.js com templates de email
+👉 Artur
+*/
+
 module.exports = {
     assunto: "Obrigado por sua generosidade!",
 
