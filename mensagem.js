@@ -84,7 +84,7 @@ Equipe do Sistema de Doação Online`,
 <body>
     <div class="container">
         <div class="header">
-            <h1>Bem-vindo(a)!</h1>
+            <h1>Bem-vindo(a) ao Sistema de Doação Online!</h1>
         </div>
         
         <div class="content">
